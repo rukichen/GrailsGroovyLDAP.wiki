@@ -14,7 +14,7 @@ What you also need to install in advance is grails. The easiest way to get it is
     source "$HOME/.sdkman/bin/sdkman-init.sh"
     sdk install grails
 ## Step 3
-Download [GGTS](https://spring.io/tools/ggts). 
+Download [GGTS](https://spring.io/tools/ggts). Install as usual.
 
 ## Trouble Shooting
 ### Problems with JDK
