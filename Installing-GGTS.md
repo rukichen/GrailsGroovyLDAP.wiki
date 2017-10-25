@@ -4,16 +4,17 @@
 Before you install some other things have to installed:
 First is the latest Java Version(at least Version 7). The following lines will install Version 8 in Linux. 
  
-`sudo apt-get install software-properties-common`
-`sudo add-apt-repository ppa:webupd8team/java`
-`sudo apt-get update`
-`sudo apt-get install oracle-java8-installer`
-`sudo apt-get install oracle-java8-set-default`
+    sudo apt-get install software-properties-common
+    sudo add-apt-repository ppa:webupd8team/java
+    sudo apt-get update
+    sudo apt-get install oracle-java8-installer
+    sudo apt-get install oracle-java8-set-default
 ## Step 2
 What you also need to install in advance is grails. The easiest way to get it is via SDK. 
-`curl -s "https://get.sdkman.io" | bash`
-`source "$HOME/.sdkman/bin/sdkman-init.sh"`
-`sdk install grails`
+
+    curl -s "https://get.sdkman.io" | bash
+    source "$HOME/.sdkman/bin/sdkman-init.sh"
+    sdk install grails
 ## Step 3
 Download [GGTS](https://spring.io/tools/ggts). 
 
