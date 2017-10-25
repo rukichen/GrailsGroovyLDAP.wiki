@@ -1,5 +1,3 @@
-# Installing GGTS
-
 ## Step 1
 Before you install some other things have to installed:
 First is the latest Java Version(at least Version 7). The following lines will install Version 8 in Linux. 
