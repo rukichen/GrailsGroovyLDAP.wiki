@@ -4,4 +4,4 @@ This site is made for people, who are working with GGTS (Grails and Groovy Tool 
 
 1. [Installing GGTS](Installing-GGTS)
 2. Installing LDAP API 1.0
-3. Working with LDAP and groovy
+3. [Working with LDAP and groovy](Groovy-LDAP-Tutorial)
