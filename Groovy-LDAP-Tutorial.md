@@ -3,9 +3,11 @@ My editor is as might have guessed GGTS, which is based on eclipse. Due to an in
 Apache themselves made a tutorial for that. For people that are used to program groovy the adaptation from the java tutorial to groovy is not so much effort, but for people that are just getting startet it might be a bit to much. 
 
 This tutorial is for mainly for groovy beginner that want to learn working with LDAP via the Apache API
+## 1. Getting started   
+### 1.1 Apache LDAP API
 To install The LDAP API please follow these short [tuotial](ApacheLDAPeclipse)
 
-### A new Groovy Project
+### 1.2 A new Groovy Project [top](top)
 
 
 Free Server to Test
