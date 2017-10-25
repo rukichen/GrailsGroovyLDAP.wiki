@@ -8,6 +8,7 @@ Problems with closed Ports under Ubuntu
     sudo ufw allow ssh
     sudo ufw allow <portnumber>
     sudo ufw allow <portnumber>/tcp
+    sudo ufw enable  (activates the ufw firewall)
 
 Tutorial for an local Server with Apache LDAP Directory
 
