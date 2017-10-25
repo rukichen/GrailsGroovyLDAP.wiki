@@ -7,7 +7,7 @@ This tutorial is for mainly for groovy beginner that want to learn working with 
 ### 1.1 Apache LDAP API
 To install The LDAP API please follow these short [tuotial](ApacheLDAPeclipse)
 
-### 1.2 A new Groovy Project [top](top)
+### 1.2 A new Groovy Project
 
 
 Free Server to Test
