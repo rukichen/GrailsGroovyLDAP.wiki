@@ -14,7 +14,7 @@ With a right click into the Project Explorer choose _New_ > _Project..._
 Go to _Groovy_ > _Groovy Project_  
 ![menu_groovy_project_02](https://user-images.githubusercontent.com/23263351/32041637-0db05352-ba35-11e7-86c5-475497e2bbaa.png)  
 
-Type in your project name. I used _my.first.groovy.project_ and will be continue with this for the rest of the tutorial. Click on _next_ .  
+Type in your project name. I used _my.first.groovy.project_ and will be continue with this for the rest of the tutorial. Click on _Next>_ .  
 ![menu_groovy_project_03](https://user-images.githubusercontent.com/23263351/32041640-10de8986-ba35-11e7-8ed0-b692f0b4b456.png)  
 
 Select the _Libraries_ Tab and click on _Add Libraries_.  
@@ -22,6 +22,17 @@ Select the _Libraries_ Tab and click on _Add Libraries_.
 
 You should have done the adding of the groovy LDAP API before this step(see above if you havn't done it yet). Select the _Groovy Runtime Libraries_ and click on _Finish_.  
 ![menu_groovy_project_05](https://user-images.githubusercontent.com/23263351/32041647-15f03c76-ba35-11e7-9f39-44a0caffaa32.png)  
+
+Now you need a package. Click with right onto _src_ and select _New_ > _Package_ . Type in the name, for me it is _first_. Click on _Finish_.  
+![menu_groovy_project_06](https://user-images.githubusercontent.com/23263351/32042392-9a74f476-ba37-11e7-82c1-f0f2cf0368da.png)  
+
+Next is the new Groovy Class. Right click on to your package and select _New_ > _Other..._ .  
+![menu_groovy_project_07](https://user-images.githubusercontent.com/23263351/32042394-9c091920-ba37-11e7-8be0-042aee0a4827.png)  
+
+Find the _Groovy_ folder and select _Groovy Class_ . Type in your file name, for me Ia choose _FirstGroovy_ and click on _Finish_.  
+![menu_groovy_project_08](https://user-images.githubusercontent.com/23263351/32042395-9ddfa110-ba37-11e7-84c1-b6e6220fbc69.png)  
+
+Now you got everything you need to start programming in groovy.
 
 ### 1.3 Setting up your local LDAP Server
 
