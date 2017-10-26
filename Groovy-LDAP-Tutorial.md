@@ -8,10 +8,9 @@ This tutorial is for mainly for groovy beginner that want to learn working with 
 [1.2 A new Groovy Project](1.2-A-new-Groovy-Project)   
 [1.3 Setting up your local LDAP Server](1.3.-Setting-up-a-local-LDAP-Server)
 
-Tutorial for an local Server with Apache LDAP Directory  
+## 2. Starting with Programming 
+[2.1 Connect and Search in the LDAP Server]  
 
-http://directory.apache.org/apacheds/basic-ug/1.4.1-changing-server-port.html  
-http://www.stefan-seelmann.de/blog/setting-up-an-ldap-server-for-your-development-environment  
 
 Free Server to Test
 
