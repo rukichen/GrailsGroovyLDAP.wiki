@@ -15,7 +15,7 @@ Go to _Groovy_ > _Groovy Project_
 ![menu_groovy_project_02](https://user-images.githubusercontent.com/23263351/32041637-0db05352-ba35-11e7-86c5-475497e2bbaa.png)  
 
 Type in your project name. I used _my.first.groovy.project_ and will be continue with this for the rest of the tutorial. Click on _Next>_ .  
-![menu_groovy_project_03](https://user-images.githubusercontent.com/23263351/32041640-10de8986-ba35-11e7-8ed0-b692f0b4b456.png)  
+![menu_groovy_project_03](https://user-images.githubusercontent.com/23263351/32042843-4644a390-ba39-11e7-896b-f20ddc4b4382.png)  
 
 Select the _Libraries_ Tab and click on _Add Libraries_.  
 ![menu_groovy_project_04](https://user-images.githubusercontent.com/23263351/32042742-dd0e30bc-ba38-11e7-9075-8f98570ab008.png)
