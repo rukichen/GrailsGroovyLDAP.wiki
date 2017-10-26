@@ -9,7 +9,7 @@ This tutorial is for mainly for groovy beginner that want to learn working with 
 [1.3 Setting up your local LDAP Server](1.3.-Setting-up-a-local-LDAP-Server)
 
 ## 2. Starting with Programming 
-[2.1 Connect and Search in the LDAP Server]  
+[2.1 Connect and Search in the LDAP Server](2.1-Connect-and-Search-in-the-LDAP-Server)  
 
 
 Free Server to Test
