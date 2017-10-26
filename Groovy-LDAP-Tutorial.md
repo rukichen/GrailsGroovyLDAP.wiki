@@ -20,9 +20,11 @@ Type in your project name. I used _my.first.groovy.project_ and will be continue
 Select the _Libraries_ Tab and click on _Add Libraries_.  
 ![menu_groovy_project_04](https://user-images.githubusercontent.com/23263351/32042742-dd0e30bc-ba38-11e7-9075-8f98570ab008.png)
   
-
-You should have done the adding of the groovy LDAP API before this step(see above if you havn't done it yet). Select the _Groovy Runtime Libraries_ and click on _Finish_.  
+If you haven't done that step. Do Step 1 and 2 in the [LDAP API Tutorial](ApacheLDAPeclipse) and move to the next picture. Otherwise select the _Groovy Runtime Libraries_ and click on _Finish_ over the next step.  
 ![menu_groovy_project_05](https://user-images.githubusercontent.com/23263351/32041647-15f03c76-ba35-11e7-9f39-44a0caffaa32.png)  
+
+Than continue in the window with selecting _yes_ for _Should all jars in the ~/.groovy/lib directory be included on the classpath?_ Question. 
+![menu_groovy_project_05a](https://user-images.githubusercontent.com/23263351/32043192-4cc4eb52-ba3a-11e7-9291-65f3a738bf73.png)  
 
 Now you need a package. Click with right onto _src_ and select _New_ > _Package_ . Type in the name, for me it is _first_. Click on _Finish_.  
 ![menu_groovy_project_06](https://user-images.githubusercontent.com/23263351/32042392-9a74f476-ba37-11e7-82c1-f0f2cf0368da.png)  
