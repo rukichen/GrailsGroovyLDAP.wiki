@@ -4,7 +4,7 @@ Apache themselves made a tutorial for that. For people that are used to program 
 
 This tutorial is for mainly for groovy beginner that want to learn working with LDAP via the Apache API
 ## 1. Getting started   
-[1.1 Apache LDAP API](ApacheLDAPeclipse)   
+[1.1 Installing Apache Directory LDAP API](1.1-Installing-Apache-Directory-LDAP-API)   
 [1.2 A new Groovy Project](1.2-A-new-Groovy-Project)   
 [1.3 Setting up your local LDAP Server](1.3.-Setting-up-a-local-LDAP-Server)
 
