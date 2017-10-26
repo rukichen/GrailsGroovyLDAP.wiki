@@ -18,7 +18,8 @@ Type in your project name. I used _my.first.groovy.project_ and will be continue
 ![menu_groovy_project_03](https://user-images.githubusercontent.com/23263351/32041640-10de8986-ba35-11e7-8ed0-b692f0b4b456.png)  
 
 Select the _Libraries_ Tab and click on _Add Libraries_.  
-![menu_groovy_project_04](https://user-images.githubusercontent.com/23263351/32041644-13d06f7e-ba35-11e7-8b28-3c9d46296b8b.png)  
+![menu_groovy_project_04](https://user-images.githubusercontent.com/23263351/32042742-dd0e30bc-ba38-11e7-9075-8f98570ab008.png)
+  
 
 You should have done the adding of the groovy LDAP API before this step(see above if you havn't done it yet). Select the _Groovy Runtime Libraries_ and click on _Finish_.  
 ![menu_groovy_project_05](https://user-images.githubusercontent.com/23263351/32041647-15f03c76-ba35-11e7-9f39-44a0caffaa32.png)  
