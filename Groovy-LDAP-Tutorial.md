@@ -8,6 +8,20 @@ This tutorial is for mainly for groovy beginner that want to learn working with 
 To install The LDAP API please follow these short [tuotial](ApacheLDAPeclipse)
 
 ### 1.2 A new Groovy Project
+With a right click into the Project Explorer choose _New_ > _Project..._  
+![menu_groovy_project_01](https://user-images.githubusercontent.com/23263351/32041562-c4634d08-ba34-11e7-99cf-d10bca6e2688.png)  
+
+Go to _Groovy_ > _Groovy Project_  
+![menu_groovy_project_02](https://user-images.githubusercontent.com/23263351/32041637-0db05352-ba35-11e7-86c5-475497e2bbaa.png)  
+
+Type in your project name. I used _my.first.groovy.project_ and will be continue with this for the rest of the tutorial. Click on _next_ .  
+![menu_groovy_project_03](https://user-images.githubusercontent.com/23263351/32041640-10de8986-ba35-11e7-8ed0-b692f0b4b456.png)  
+
+Select the _Libraries_ Tab and click on _Add Libraries_.  
+![menu_groovy_project_04](https://user-images.githubusercontent.com/23263351/32041644-13d06f7e-ba35-11e7-8b28-3c9d46296b8b.png)  
+
+You should have done the adding of the groovy LDAP API before this step(see above if you havn't done it yet). Select the _Groovy Runtime Libraries_ and click on _Finish_.  
+![menu_groovy_project_05](https://user-images.githubusercontent.com/23263351/32041647-15f03c76-ba35-11e7-9f39-44a0caffaa32.png)  
 
 ### 1.3 Setting up your local LDAP Server
 
