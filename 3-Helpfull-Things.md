@@ -1,0 +1,1 @@
+Here I document solutions for problems I had. 
